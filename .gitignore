@@ -1,0 +1,22 @@
+.idea/
+.vscode/
+*.iml
+
+# Backend (Spring Boot / Maven)
+Backend/target/
+Backend/.mvn/
+Backend/.classpath
+Backend/.project
+Backend/.settings/
+
+# Front (Flutter)
+Fr/.dart_tool/
+Fr/build/
+Fr/.flutter-plugins
+Fr/.flutter-plugins-dependencies
+Fr/.metadata
+Fr/.idea/
+
+# OS
+Thumbs.db
+Desktop.ini

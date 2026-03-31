@@ -1,0 +1,13 @@
+package com.medassist.backend.repository;
+
+import com.medassist.backend.model.Medication;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface MedicationRepository extends JpaRepository<Medication, Long> {
+
+    List<Medication> findByUserId(Long userId);
+
+    long countByUserId(Long userId);
+}
